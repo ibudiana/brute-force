@@ -34,6 +34,7 @@ Aplikasi akan mengeksekusi fungsi terkait dan mengukur waktu eksekusi (timeExecu
 Hasil ditampilkan di console dan disimpan ke array ringkasan (data).
 Aplikasi akan menanyakan apakah ingin mencoba lagi; jika tidak, menampilkan console.table(data).
 
+```
 === Aplikasi Brute Force Password ===
 Mencoba: 1 + 202345 → c463d89a4bfc839bd51472c40978fc94
 Mencoba: 2 + 202345 → 421fd5c4d152e7a57dc02eeda8f14aaf
@@ -50,3 +51,4 @@ Waktu eksekusi: 1 ms, PIN ditemukan: PIN ditemukan: 202345 → 0110b96270248f746
 │ 2 │ 'Waktu eksekusi Brute Force Unknown Salt + KDF 3: 14824 ms, PIN ditemukan: 3 + 202345 → b20f8b0405b88e2b0b50eb3356d34ba7' │
 │ 3 │ 'Waktu eksekusi Brute Force Dictionary Attack: 1 ms, PIN ditemukan: PIN ditemukan: 202345 → 0110b96270248f746ecca06f1ce09746' │
 └─────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+```
