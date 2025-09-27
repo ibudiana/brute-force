@@ -1,0 +1,26 @@
+{
+  "name": "sistem-autentikasi",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "password",
+    "public",
+    "key",
+    "authentication",
+    "biometik",
+    "and",
+    "multi",
+    "factor"
+  ],
+  "author": "ibudiana",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "inquirer": "^8.2.7"
+  }
+}
